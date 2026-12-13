@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+
+    <color name="player_background">#F4F6FB</color>
+    <color name="player_primary">#4F46E5</color>
+    <color name="player_secondary">#E0E7FF</color>
+    <color name="player_surface">#FFFFFF</color>
+    <color name="player_text">#172033</color>
+    <color name="player_text_secondary">#64748B</color>
+    <color name="player_border">#DCE1EE</color>
+
+
+</resources>
